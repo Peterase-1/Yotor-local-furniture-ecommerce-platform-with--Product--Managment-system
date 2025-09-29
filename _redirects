@@ -1,0 +1,3 @@
+# Netlify redirects file
+# Handle any 404s by redirecting to index.html
+/*    /index.html   200
